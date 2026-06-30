@@ -1,0 +1,12 @@
+{
+  "name": "findlytics",
+  "private": false,
+  "description": "LRCLIB + Deezer lyrics search. Star on GitHub for unlimited searches.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create findLytics-db"
+  },
+  "license": "MIT"
+}

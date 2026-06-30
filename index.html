@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" class="feature-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>findLytics</title>
+  <link rel="stylesheet" href="/js/langTabs.css">
+  <link rel="stylesheet" href="/js/featurePage.css">
+  <link rel="stylesheet" href="lyrics.css">
+</head>
+<body class="feature-page">
+  <div class="feature-shell">
+    <div class="feature-top">
+      <span></span>
+      <div id="langSlot"></div>
+    </div>
+    <div class="feature-card lyrics-card">
+      <div class="feature-card-head">
+        <h1 id="pageTitle">Find Lyrics</h1>
+        <p class="sub" id="pageSub"></p>
+      </div>
+      
+      <div class="pdf-quota" id="quotaBox"></div>
+      <div class="unlock-panel" id="starPanel" hidden>
+        <p class="unlock-title" id="starTitle"></p>
+        <p class="unlock-desc" id="starDesc"></p>
+        <a class="btn-primary btn-link" id="starBtn" href="/api/github/login">GitHub</a>
+      </div>
+      <form class="search-form" id="searchForm">
+        <label><span id="lblTitle"></span><input type="search" id="qTitle" autocomplete="off"></label>
+        <label><span id="lblArtist"></span><input type="search" id="qArtist" autocomplete="off"></label>
+        <p class="hint" id="searchHint"></p>
+        <button type="submit" class="btn-primary" id="searchBtn">Search</button>
+      </form>
+      <p class="err" id="errBox" hidden></p>
+      <div id="searchLoading" class="loading-panel" hidden></div>
+      <div class="results-wrap" id="resultsWrap" hidden>
+        <table class="results-table">
+          <thead><tr>
+            <th id="thTitle"></th><th id="thArtist"></th><th id="thAlbum"></th><th id="thYear"></th>
+          </tr></thead>
+          <tbody id="resultsBody"></tbody>
+        </table>
+      </div>
+    </div></div>
+  <script type="module" src="lyrics.js"></script>
+</body></html>
