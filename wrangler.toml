@@ -15,7 +15,7 @@ database_id = "REPLACE_WITH_YOUR_D1_ID"
 
 [vars]
 QUOTA_DISABLED = "true"
-GITHUB_STAR_REPO = "moser/findLytics"
+GITHUB_STAR_REPO = "moser10/findLytics"
 
 # Secrets: wrangler secret put GITHUB_CLIENT_ID
 #           wrangler secret put GITHUB_CLIENT_SECRET
